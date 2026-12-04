@@ -1,7 +1,7 @@
 /* =====================================================================
    HOMOLOGAÇÃO TÉCNICA: TECHMART CORPORATE SYSTEMS (db_techmart)
    CANDIDATO(A): Maria Mendes
-   TURMA: [Sua Turma] | DATA: 11/11/2026
+   TURMA: 2 EM | DATA: 11/11/2026
    ARQUIVO: 03_sprint3_automacao_dcl.sql
    ===================================================================== */
 
